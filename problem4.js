@@ -26,8 +26,4 @@ function gonoVote(array) {
  
 }
 
-let votes =12345;
-let result = gonoVote(votes);
-console.log(result)
-
 

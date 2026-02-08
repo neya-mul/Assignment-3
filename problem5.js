@@ -15,7 +15,7 @@ function  analyzeText(str) {
     }
     else{return "Invalid"}
 }
- let result = analyzeText('I duiotyr riutfoir rouigfo');
- console.log(result)
+
+
 
 

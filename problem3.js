@@ -39,12 +39,6 @@ function finalScore (omr) {
 }
 
 
-let obj = { right: 30, wrong: 30, skip: 40 };
-
-
-let result = finalScore(obj);
-console.log(result)
-
 
 
 

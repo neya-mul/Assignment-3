@@ -13,13 +13,12 @@ function newPrice(currentPrice , discount ) {
               return "Invalid"
        }
 
-     
-
-
 
 }
-let result = newPrice(500,7.45636);
-console.log(result);
+
+
+
+
 
 
 

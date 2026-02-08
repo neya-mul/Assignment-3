@@ -15,5 +15,7 @@ function validOtp(otp) {
   }
 
 }
-let result = validOtp("ph454980")
-console.log(result)
+
+
+
+
